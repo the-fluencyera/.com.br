@@ -123,7 +123,8 @@ b,strong{font-weight:700}
 .final__text{text-align:center}
 .final__text .title{font-size:clamp(1.6rem,4.4vw,2.4rem)}
 .final__plan{background:var(--card);display:inline-block;padding:.5rem 1.2rem;border-radius:999px;font-size:.85rem;font-weight:700;margin-bottom:1.4rem}
-.footer{padding:2rem 1rem;text-align:center;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;border-top:1px solid var(--card)}
+.footer{padding:1rem 1rem;text-align:center;font-size:.50rem;letter-spacing:.14em;text-transform:uppercase;border-top:1px solid var(--card)}
+
 
 /* ---------- Animação ao rolar ---------- */
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
